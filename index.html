@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Troca de iPhone Xerife Imports | Ceilândia</title>
-<meta name="description" content="Troque seu iPhone usado na Xerife Imports, no Shopping Popular da Ceilândia. Avaliação na hora e seu usado entra como parte do pagamento. Vem ser feliz!">
+<meta name="description" content="Troque seu iPhone usado na Xerife Imports, na Ceilândia: lojas no Shopping Popular e no Posto Ipiranga da QNN 34. Avaliação na hora e seu usado entra como parte do pagamento. Vem ser feliz!">
 <meta name="theme-color" content="#f1f1ef">
 <meta property="og:title" content="Troca de iPhone | Xerife Imports">
-<meta property="og:description" content="Seu iPhone usado vale como parte do pagamento. Avaliação na hora no Shopping Popular da Ceilândia.">
+<meta property="og:description" content="Seu iPhone usado vale como parte do pagamento. Avaliação na hora nas lojas do Shopping Popular e do Posto Ipiranga, na Ceilândia.">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://xerifeimports.com.br/">
@@ -27,23 +27,30 @@
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
-  "@type":"MobilePhoneStore",
-  "name":"Xerife Imports",
-  "slogan":"Vem ser feliz",
-  "telephone":"+55 61 99434-8743",
-  "address":{
-    "@type":"PostalAddress",
-    "streetAddress":"QNN 34, Área Especial F – Shopping Popular da Ceilândia, Box 359/360",
-    "addressLocality":"Brasília",
-    "addressRegion":"DF",
-    "postalCode":"72220-346",
-    "addressCountry":"BR"
-  },
-  "openingHoursSpecification":[
-    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:30","closes":"18:00"},
-    {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"09:30","closes":"14:00"}
-  ],
-  "sameAs":["https://www.instagram.com/xerifeimports/","https://www.facebook.com/xerifeimports"]
+  "@graph":[
+    {
+      "@type":"MobilePhoneStore",
+      "name":"Xerife Imports – Shopping Popular",
+      "slogan":"Vem ser feliz",
+      "telephone":"+55 61 99434-8743",
+      "address":{"@type":"PostalAddress","streetAddress":"Shopping Popular da Ceilândia, QNM 11, Lote 3, Box 359/360","addressLocality":"Brasília","addressRegion":"DF","postalCode":"72215-110","addressCountry":"BR"},
+      "geo":{"@type":"GeoCoordinates","latitude":-15.8196862,"longitude":-48.1023168},
+      "sameAs":["https://www.instagram.com/xerifeimports/","https://www.facebook.com/xerifeimports"]
+    },
+    {
+      "@type":"MobilePhoneStore",
+      "name":"Xerife Imports – Posto Ipiranga",
+      "slogan":"Vem ser feliz",
+      "telephone":"+55 61 99434-8743",
+      "address":{"@type":"PostalAddress","streetAddress":"QNN 34, Área Especial F – Posto Ipiranga","addressLocality":"Brasília","addressRegion":"DF","postalCode":"72220-346","addressCountry":"BR"},
+      "geo":{"@type":"GeoCoordinates","latitude":-15.8436076,"longitude":-48.1053338},
+      "openingHoursSpecification":[
+        {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:30","closes":"18:00"},
+        {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"09:30","closes":"14:00"}
+      ],
+      "sameAs":["https://www.instagram.com/xerifeimports/","https://www.facebook.com/xerifeimports"]
+    }
+  ]
 }
 </script>
 
@@ -202,32 +209,20 @@
   }
   .tip b{color:var(--ink)}
 
-  .visit{display:grid;gap:16px}
-  .map{
-    width:100%;aspect-ratio:16/10;border:0;border-radius:var(--r);background:var(--bg-2);
-  }
-  .map-link{
-    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
-    text-decoration:none;text-align:center;border:1px solid var(--line);max-width:100%;
-    background:
-      radial-gradient(circle at 50% 45%, rgba(18,19,20,.06), transparent 45%),
-      repeating-linear-gradient(0deg, transparent 0 39px, rgba(18,19,20,.05) 39px 40px),
-      repeating-linear-gradient(90deg, transparent 0 39px, rgba(18,19,20,.05) 39px 40px),
-      var(--bg-2);
-  }
-  .map-link .pin{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--black);color:#fff;margin-bottom:8px;box-shadow:0 0 0 10px rgba(18,19,20,.08)}
-  .map-link .pin svg{width:26px;height:26px}
-  .map-link b{font-size:18px}
-  .map-link span{font-size:13px;color:var(--soft)}
-  .map-link em{font-style:normal;font-size:13px;font-weight:600;margin-top:10px;color:var(--ink)}
-  .map-link:hover em{text-decoration:underline}
-  .addr{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+  .stores{display:grid;gap:16px}
+  .store{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+  .store iframe{display:block;width:100%;aspect-ratio:16/10;border:0;background:var(--gray)}
+  .addr{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+  .addr .tag{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
   .addr h3{font-size:18px;font-weight:600;margin-bottom:6px}
   .addr p{font-size:14px;color:var(--soft);line-height:1.55}
   .addr .hours{margin-top:12px}
   .addr .hours b{color:var(--ink);font-weight:600}
-  .addr .rate{margin:14px 0 18px}
+  .addr .rate{margin-top:10px}
+  .addr .rate a{text-decoration:none}
+  .addr .rate a:hover{text-decoration:underline}
   .addr .rate .stars{font-size:13px}
+  .addr .btns{margin-top:auto;padding-top:18px}
   .btns{display:flex;gap:10px;flex-wrap:wrap}
   .btn{
     flex:1 1 140px;display:inline-flex;align-items:center;justify-content:center;gap:8px;
@@ -275,8 +270,7 @@
     .proof li:first-child{padding-left:0}
     .scroll-hint{grid-column:1/-1;justify-self:center}
     .steps{grid-template-columns:repeat(3,1fr)}
-    .visit{grid-template-columns:1.4fr 1fr;align-items:stretch}
-    .map{aspect-ratio:auto;height:100%;min-height:320px}
+    .stores{grid-template-columns:1fr 1fr}
     .sticky{display:none}
     footer{padding-bottom:32px}
   }
@@ -310,7 +304,7 @@
   <div class="wrap fold">
     <div class="top">
       <a class="logo" href="#" aria-label="Xerife Imports"><svg role="img" aria-hidden="true"><use href="#xlogo"/></svg></a>
-      <a class="rating" href="#visite" aria-label="Nota 4,3 no Google, 45 avaliações">
+      <a class="rating" href="#visite" aria-label="Nota 4,3 no Google, 46 avaliações">
         <span class="g">4,3</span><span class="stars" aria-hidden="true">★★★★★</span><span>Google</span>
       </a>
     </div>
@@ -319,7 +313,7 @@
       <h1>Quer trocar seu <strong>iPhone <em>usado?</em></strong></h1>
       <span class="chip">O Xerife <b>avalia na hora.</b> <i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.00 2.80 L14.50 7.67 L19.97 7.40 L17.00 12.00 L19.97 16.60 L14.50 16.33 L12.00 21.20 L9.50 16.33 L4.03 16.60 L7.00 12.00 L4.03 7.40 L9.50 7.67Z"/><circle cx="12.00" cy="2.80" r="1.6"/><circle cx="19.97" cy="7.40" r="1.6"/><circle cx="19.97" cy="16.60" r="1.6"/><circle cx="12.00" cy="21.20" r="1.6"/><circle cx="4.03" cy="16.60" r="1.6"/><circle cx="4.03" cy="7.40" r="1.6"/><circle cx="12" cy="12" r="2.2" fill="#121314"/></svg></i></span>
 
-      <p class="sub">Seu usado vale como <b>parte do pagamento</b> num iPhone novo ou seminovo. Loja física no Shopping Popular da Ceilândia.</p>
+      <p class="sub">Seu usado vale como <b>parte do pagamento</b> num iPhone novo ou seminovo. Lojas no Shopping Popular e no Posto Ipiranga da QNN 34, Ceilândia.</p>
 
       <div class="pick">
         <div class="seg" role="group" aria-label="O que você quer fazer">
@@ -345,9 +339,9 @@
       <p class="cta-note">Resposta rápida no WhatsApp · sem compromisso</p>
 
       <ul class="proof">
-        <li><b>4,3 ★</b><span>45 avaliações<br>no Google</span></li>
+        <li><b>4,3 ★</b><span>46 avaliações<br>no Google</span></li>
         <li><b>+91 mil</b><span>seguidores no<br>Instagram</span></li>
-        <li><b>Loja física</b><span>Shopping Popular<br>da Ceilândia</span></li>
+        <li><b>2 lojas</b><span>Shopping Popular<br>e Posto Ipiranga</span></li>
       </ul>
     </div>
 
@@ -384,23 +378,41 @@
 
   <section class="more" id="visite">
     <div class="wrap">
-      <p class="eyebrow">Loja física</p>
+      <p class="eyebrow">Lojas físicas</p>
       <h2>Vem ser feliz no Xerife 🤠</h2>
-      <div class="visit">
-        <a class="map map-link" href="https://www.google.com/maps/search/?api=1&query=Xerife+Imports+Shopping+Popular+Ceil%C3%A2ndia" target="_blank" rel="noopener"><span class="pin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><b>Shopping Popular da Ceilândia</b><span>Ao lado do Posto Ipiranga · Ceilândia Sul</span><em>Abrir no Google Maps ↗</em></a>
-        <div class="addr">
-          <h3>Shopping Popular · Box 359/360</h3>
-          <p>QNN 34, Área Especial F – ao lado do Posto Ipiranga<br>Ceilândia Sul, Brasília – DF, 72220-346</p>
-          <p class="hours"><b>Seg a Sáb</b> 9h30 às 18h · <b>Dom</b> 9h30 às 14h</p>
-          <p class="rate"><b>4,3</b> <span class="stars" aria-hidden="true">★★★★★</span> 45 avaliações no Google</p>
-          <div class="btns">
-            <a class="btn wa js-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
-            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Xerife+Imports+Shopping+Popular+Ceil%C3%A2ndia" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-              Como chegar
-            </a>
+      <div class="stores">
+        <article class="store">
+          <iframe src="https://maps.google.com/maps?q=Shopping+Popular+de+Ceil%C3%A2ndia,+QNM+11+Lote+3,+Ceil%C3%A2ndia,+Bras%C3%ADlia&amp;z=16&amp;hl=pt-BR&amp;output=embed" title="Mapa: Shopping Popular da Ceilândia" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="addr">
+            <span class="tag">Loja 1</span>
+            <h3>Shopping Popular · Box 359/360</h3>
+            <p>Shopping Popular da Ceilândia – QNM 11, Lote 3<br>Ceilândia Sul, Brasília – DF, 72215-110</p>
+            <div class="btns">
+              <a class="btn wa js-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+              <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Shopping+Popular+de+Ceil%C3%A2ndia&amp;destination_place_id=ChIJb_Et6YHNW5MRkQ72GibSeQw" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+                Como chegar
+              </a>
+            </div>
           </div>
-        </div>
+        </article>
+        <article class="store">
+          <iframe src="https://maps.google.com/maps?q=Xerife+imports,+QNN+34+%C3%A1rea+especial+F,+Ceil%C3%A2ndia,+Bras%C3%ADlia&amp;z=16&amp;hl=pt-BR&amp;output=embed" title="Mapa: Xerife Imports no Posto Ipiranga da QNN 34" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="addr">
+            <span class="tag">Loja 2</span>
+            <h3>Posto Ipiranga · QNN 34</h3>
+            <p>QNN 34, Área Especial F – no Posto Ipiranga<br>Ceilândia Sul, Brasília – DF, 72220-346</p>
+            <p class="hours"><b>Seg a Sáb</b> 9h30 às 18h · <b>Dom</b> 9h30 às 14h</p>
+            <p class="rate"><a href="https://www.google.com/maps/search/?api=1&amp;query=Xerife+imports&amp;query_place_id=ChIJaY1SFwDNW5MRE29586TElo8" target="_blank" rel="noopener"><b>4,3</b> <span class="stars" aria-hidden="true">★★★★★</span> 46 avaliações no Google</a></p>
+            <div class="btns">
+              <a class="btn wa js-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+              <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Xerife+imports&amp;destination_place_id=ChIJaY1SFwDNW5MRE29586TElo8" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+                Como chegar
+              </a>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -410,7 +422,9 @@
   <div class="wrap">
     <a class="logo" href="#" aria-label="Xerife Imports"><svg role="img" aria-hidden="true"><use href="#xlogo"/></svg></a>
     <span class="slogan">Vem ser feliz 🤠</span>
-    <div>Shopping Popular da Ceilândia – QNN 34, Área Especial F, Box 359/360 – Ceilândia Sul, Brasília/DF · WhatsApp <span style="white-space:nowrap">(61) 99434-8743</span></div>
+    <div>Loja 1: Shopping Popular da Ceilândia, Box 359/360 – QNM 11, Lote 3, Ceilândia Sul</div>
+    <div>Loja 2: QNN 34, Área Especial F – Posto Ipiranga, Ceilândia Sul · Brasília/DF</div>
+    <div>WhatsApp <span style="white-space:nowrap">(61) 99434-8743</span></div>
     <div>Xerife Imports Comércio de Produtos Eletrônicos Ltda · CNPJ 67.019.225/0001-60</div>
     <nav>
       <a href="https://www.instagram.com/xerifeimports/" target="_blank" rel="noopener">Instagram</a>
